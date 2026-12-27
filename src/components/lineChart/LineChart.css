@@ -1,0 +1,41 @@
+.line-chart {
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.line-chart > div {
+    width: 100%;
+    min-height: 280px;
+}
+
+.line-chart svg {
+    display: block;
+    max-width: 100%;
+    font-family: inherit;
+}
+
+.line-chart svg > rect:first-child {
+    fill: transparent !important;
+}
+
+.line-chart svg text {
+    fill: #bcb8d2 !important;
+    font-family: inherit !important;
+}
+
+.line-chart svg line {
+    stroke: rgb(255 255 255 / 13%) !important;
+}
+
+.line-chart svg path[stroke="#3366cc"] {
+    stroke: #9b86ff !important;
+    stroke-width: 3px !important;
+}
+
+@media (max-width: 560px) {
+    .line-chart > div {
+        min-height: 260px;
+    }
+}
